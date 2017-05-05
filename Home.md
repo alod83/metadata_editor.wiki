@@ -9,6 +9,8 @@ You can check out the online version of the Application [here](#..).
 
 ## Installation
 To run WeME on your PC, you need to install a Web Server, i.e. [XAMPP](https://www.apachefriends.org/index.html), and create a database to manage the data. Then, you can download our Dump file, containing the database structure with all the tables.
+### Database Structure
+![WeME Database Structure](https://image.ibb.co/nDZ4BQ/We_ME_db_structure.png)
 
 ## Data Types
 Allowed resources are a subset of the [Europeana Data Model (EDM)](http://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_Documentation/EDM_Mapping_Guidelines_v2.3_112016.pdf) ontology: _person_, _place_ and _cultural heritage object_ (CHO). We choose EDM to represent our data because it defines relations among resources in a very efficient way: a CHO is related to a person, if the person is its author, as well as a place is related to a CHO, if the CHO was created in that place.
