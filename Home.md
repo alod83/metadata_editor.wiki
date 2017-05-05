@@ -34,6 +34,7 @@ The homepage consists of two sections:
 Here you can view the data you searched for. In the _left column_, you can find a picture and all the resources associated with the one you're visualising. In the right column, you can find all the data about the resource you're visualising, such as the name, birth date, birth place, biography, etc. You can also find a button to edit that resource and a button to delete it. In the _Collections_ subsection, you can see in which of your collection the resource is inserted, and you can also add it to a new collection.
 
 ***
+
 ### Resource Editor Page
 ![WeME Resource Editor Page](https://image.ibb.co/iKkcWQ/We_ME_editor.gif)
 The resource record consists of three sections:
@@ -52,6 +53,12 @@ In this page, you can view, edit, export, add and delete your collections. The V
 ### Database Page
 ![WeME Database Page](https://image.ibb.co/juwHWQ/We_ME_database.png)
 In this page, you can visualise the entire database, view the total number of records and the quantity of resources by type. You can click on the yellow bars to expand each type and visualise the resources in details, with the possibility to click the View button to see a certain resource in the [Resource View Page](#resource-view-page). In addition, you can export the entire database in two formats: [CSV (Comma-Separated Values)](https://en.wikipedia.org/wiki/Comma-separated_values), the most common format used to import data into the database, or [JSON-LD](https://en.wikipedia.org/wiki/JSON-LD), a method of encoding Linked Data using JSON.
+
+***
+
+### Import Page
+
+
 
 # Libraries
 WeME uses the following libraries:
