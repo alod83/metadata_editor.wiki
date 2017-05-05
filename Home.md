@@ -16,4 +16,4 @@ Allowed resources are a subset of the [Europeana Data Model (EDM)](http://pro.eu
 ### Homepage
 The homepage
 ![WeME Homepage Layout](http://i64.tinypic.com/2naqlqd.png)
-`<iframe width="630" height="394" src="https://www.useloom.com/embed/b08898f995e64384a8a1759126b3317a" frameborder="0" allowfullscreen></iframe>`
+<iframe width="630" height="394" src="https://www.useloom.com/embed/b08898f995e64384a8a1759126b3317a" frameborder="0" allowfullscreen></iframe>
