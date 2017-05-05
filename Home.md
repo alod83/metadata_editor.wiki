@@ -21,6 +21,6 @@ The homepage consists of two sections:
 * **Search console**: with this console you can _search for data into the database_, specifying the type of data you're looking for and the string you want to search. While your writing after selecting the type, the input will automatically suggest results present in the database (or you can simply view the entire list double clicking on the input bar). The small buttons below links to the _Database View_ page, the _Credits Page_ and the _Tutorial Page_.
 
 ### Resource View Page
-![WeME Resource Page](https://image.ibb.co/h88aJ5/We_ME_resource1.png)
+![WeME Resource Page](https://image.ibb.co/hC9nWQ/We_ME_resource1.png)
 
 Here you can view the data you searched for. In the _left column_, you can find a picture and all the resources associated with the one you're visualising. In the right column, you can find all the data about the resource you're visualising, such as the name, birth date, birth place, biography, etc. You can also find a button to edit that resource and a button to delete it. In the _Collections_ subsection, you can see in which of your collection the resource is inserted, and you can also add it to a new collection.
