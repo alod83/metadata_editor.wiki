@@ -24,10 +24,13 @@ The homepage consists of two sections:
 
 ### Resource View Page
 ![WeME Resource Page](https://image.ibb.co/hC9nWQ/We_ME_resource1.png)
-
 Here you can view the data you searched for. In the _left column_, you can find a picture and all the resources associated with the one you're visualising. In the right column, you can find all the data about the resource you're visualising, such as the name, birth date, birth place, biography, etc. You can also find a button to edit that resource and a button to delete it. In the _Collections_ subsection, you can see in which of your collection the resource is inserted, and you can also add it to a new collection.
 
 ***
 ### Resource Editor Page
 ![WeME Resource Editor Page](https://image.ibb.co/iKkcWQ/We_ME_editor.gif)
+The resource record consists of three sections:
+* **Person Box**: the editor gives the possibility to add/edit a new person, by specifying the following fields: name, surname, birth date, birth place, death date, death place, image link, Wikipedia link, VIAF link. There is also the checkbox still alive, which allows specifying whether the person is or not still alive. The user can edit all the fields, manually, or she can select the check with DBpedia/check with VIAF buttons, to populate, if available, the fields from DBpedia/VIAF. When the information is ready, the user can click the send button, to store the person in the knowledge base. If the person is already present in the knowledge base, the editor gives an alert.
+* **Place Box**: the editor provides a form to add/edit a new place, by specifying the following fields: original name, English name, country, region, population, latitude, longitude, description, image link, Wikipedia link and GeoNames link. The user can edit all fields manually or she/he can use the button check with DBpedia/check with GeoNames, as specified in the case of the add person box.
+* **CHO box**: the editor allows the user to add a new cultural heritage object, such as a letter, a painting and so on, by specifying the following fields: original title, English title, author, creation date, issue date, type (text, video, sound, image, 3D), language, description, image link and Wikipedia link. All these fields, which follow the ontology defined by the Europeana Data Model, should be added by the user manually.
 
