@@ -11,6 +11,7 @@ You can check out the online version of the Application [here](#..).
 To run WeME on your PC, you need to install a Web Server, i.e. [XAMPP](https://www.apachefriends.org/index.html), and create a database to manage the data. Then, you can download our Dump file, containing the database structure with all the tables.
 ### Database Structure
 ![WeME Database Structure](https://image.ibb.co/nDZ4BQ/We_ME_db_structure.png)
+
 The database structure consists of five tables:
 * **Persons**, **Places** and **CHO** tables: these tables contains all the data relative to the resources. Each table has some required fields (key_id, name, surname, birthdate, birthplace for Persons; key_id, original_name for Places; key_id, original_title, author, creation_date, type for CHO), which are required on client-side, during the insertion with the [Resource Editor](#resource-editor-page).
 * **Users**: this table contains all the data about registered users, such as email, password, first name and last name. These data are used during the login process and to associate a user to a collection.
