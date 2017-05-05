@@ -1,4 +1,4 @@
-``# Welcome to WeME wiki page!
+# Welcome to WeME wiki page!
 
 ## Introduction
 Within the field of Digital Humanities, a great effort has been made to digitise documents and collections in order to build catalogues and exhibitions on the Web. We present WeME, a Web application for building a knowledge base, which can be used to describe digital documents. WeME can be used by different categories of users: archivists/librarians and scholars. WeME extracts information from some well-known Linked Data nodes, i.e. DBpedia and GeoNames, as well as traditional Web sources, i.e. VIAF.
@@ -14,6 +14,6 @@ Allowed resources are a subset of the [Europeana Data Model (EDM)](http://pro.eu
 
 ## Layout
 ### Homepage
-The homepage
-![WeME Homepage Layout](http://i64.tinypic.com/2naqlqd.png)
-<iframe width="630" height="394" src="https://www.useloom.com/embed/b08898f995e64384a8a1759126b3317a" frameborder="0" allowfullscreen></iframe>
+![WeME Homepage Layout](https://image.ibb.co/hsipBQ/weme_home3.gif)
+The homepage consists of two sections:
+* Header: in this section, you can log in to your personal account, both manually or using your social media accounts (Google or Facebook). You can also create your own profile if you're new. Once you're logged in, you'll see new buttons appear. The _Add Record_ button allows you to open the menu to add some new records; this process will be described later. The _Collections_ button links to your collections page, where you can manage, edit, add or delete personal collections of data. The _Logout_ button is pretty self-explanatory.
