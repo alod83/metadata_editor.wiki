@@ -11,7 +11,11 @@ You can check out the online version of the Application [here](#..).
 To run WeME on your PC, you need to install a Web Server, i.e. [XAMPP](https://www.apachefriends.org/index.html), and create a database to manage the data. Then, you can download our Dump file, containing the database structure with all the tables.
 ### Database Structure
 ![WeME Database Structure](https://image.ibb.co/nDZ4BQ/We_ME_db_structure.png)
-
+The database structure consists of five tables:
+* **Persons**, **Places** and **CHO** tables: these tables contains all the data relative to the resources. Each table has some required fields (key_id, name, surname, birthdate, birthplace for Persons; key_id, original_name for Places; key_id, original_title, author, creation_date, type for CHO), which are required on client-side, during the insertion with the [Resource Editor](#resource-editor-page).
+* **Users**: this table contains all the data about registered users, such as email, password, first name and last name. These data are used during the login process and to associate a user to a collection.
+* **Collections**: this table contains the data to associate a user to his own collections.
+* **Coll_associations**: this table contains the data to associate one or more resources to one or more collections.
 ## Data Types
 Allowed resources are a subset of the [Europeana Data Model (EDM)](http://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_Documentation/EDM_Mapping_Guidelines_v2.3_112016.pdf) ontology: _person_, _place_ and _cultural heritage object_ (CHO). We choose EDM to represent our data because it defines relations among resources in a very efficient way: a CHO is related to a person, if the person is its author, as well as a place is related to a CHO, if the CHO was created in that place.
 
