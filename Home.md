@@ -43,7 +43,7 @@ Here you can view the data you searched for. In the _left column_, you can find 
 ### Resource Editor Page
 ![WeME Resource Editor Page](https://image.ibb.co/iKkcWQ/We_ME_editor.gif)
 
-[Watch the full tutorial video about adding resources](https://youtu.be/URJUKQfXtI8)
+> [**Video tutorial video about adding resources**](https://youtu.be/URJUKQfXtI8)
 
 The resource record consists of three sections:
 * **Person Box**: the editor gives the possibility to add/edit a new person, by specifying the following fields: _name, surname, birth date, birth place, death date, death place, image link, Wikipedia link, VIAF link_. There is also the _checkbox still alive_, which allows specifying whether the person is or not still alive. The user can edit all the fields, manually, or she can select the _check with DBpedia/check with VIAF_ buttons, to populate, if available, the fields from DBpedia/VIAF. When the information is ready, the user can click the send button, to store the person in the knowledge base. If the person is already present in the knowledge base, the editor gives an alert.
