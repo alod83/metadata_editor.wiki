@@ -1,4 +1,3 @@
-# Welcome to WeME wiki page!
 ![WeME Logo](https://image.ibb.co/mYQHFk/Logo2.png)
 
 ## Introduction
