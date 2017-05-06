@@ -52,12 +52,19 @@ In this page, you can view, edit, export, add and delete your collections. The V
 
 ### Database Page
 ![WeME Database Page](https://image.ibb.co/juwHWQ/We_ME_database.png)
-In this page, you can visualise the entire database, view the total number of records and the quantity of resources by type. You can click on the yellow bars to expand each type and visualise the resources in details, with the possibility to click the View button to see a certain resource in the [Resource View Page](#resource-view-page). In addition, you can export the entire database in two formats: [CSV (Comma-Separated Values)](https://en.wikipedia.org/wiki/Comma-separated_values), the most common format used to import data into the database, or [JSON-LD](https://en.wikipedia.org/wiki/JSON-LD), a method of encoding Linked Data using JSON.
+In this page, you can visualise the entire database, view the total number of records and the number of resources by type. You can click on the yellow bars to expand each type and visualise the resources in details, with the possibility to click the View button to see a certain resource in the [Resource View Page](#resource-view-page). In addition, you can export the entire database in two formats: [CSV (Comma-Separated Values)](https://en.wikipedia.org/wiki/Comma-separated_values), the most common format used to import data into the database, or [JSON-LD](https://en.wikipedia.org/wiki/JSON-LD), a method of encoding Linked Data using JSON.
 
 ***
 
 ### Import Page
-
+![WeME Import Page](https://image.ibb.co/g4V1ak/WeME_csv.gif)
+In this page, you can import a CSV file into the database. Since the import action may cause several errors, the procedure follows some **strict rules**:
+* you have to choose the type of data you want to import (person, place or CHO);
+* you have to be sure your file contains the correct number of fields;
+* the field delimiter must be a comma (,); all the commas (,) within the fields must be escaped correctly;
+* the row delimiter must be an end-of-line (\n); all the end-of-line (\n) within the fields must be escaped correctly;
+* the field must be enclosed in double quotes ("); all the double quotes (") within the fields must be escaped correctly;
+* the first line of your file must include the table fields, which you can copy from the input bar below the instructions;
 
 
 # Libraries
