@@ -1,22 +1,20 @@
 # Welcome to WeME wiki page!
 ![WeME Logo](https://image.ibb.co/nHWRrQ/Logo.png)
 
-# Index
+## Index
 * [Introduction](#introduction)
 * [Online Version](#online-version)
 * [Installation](#installation)
 * [Introduction](#introduction)
-** [Database Structure](#database-structure)
+  * [Database Structure](#database-structure)
 * [Layout](#layout)
-+ [Homepage](#homepage)
-+ [Resource View Page](#resource-view-page)
-+ [Resource Editor Page](#resource-editor-page)
-+ [Collections Page](#collections-page)
-+ [Database Page](#database-page)
-+ [Import Page](#import-page)
+  * [Homepage](#homepage)
+  * [Resource View Page](#resource-view-page)
+  * [Resource Editor Page](#resource-editor-page)
+  * [Collections Page](#collections-page)
+  * [Database Page](#database-page)
+  * [Import Page](#import-page)
 * [Libraries](#libraries)
-
-
 
 ## Introduction
 Within the field of Digital Humanities, a great effort has been made to digitise documents and collections in order to build catalogues and exhibitions on the Web. We present **WeME - The Web Metadata Editor**, a Web application for building a knowledge base, which can be used to describe digital documents. WeME can be used by different categories of users: archivists/librarians and scholars. WeME extracts information from some well-known Linked Data nodes, i.e. DBpedia and GeoNames, as well as traditional Web sources, i.e. VIAF.
