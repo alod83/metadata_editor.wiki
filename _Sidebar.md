@@ -12,3 +12,4 @@
   * [Database Page](#database-page)
   * [Import Page](#import-page)
 * [Libraries](#libraries)
+* [Credits](#credits)
