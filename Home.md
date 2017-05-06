@@ -12,8 +12,8 @@ To run WeME on your PC, you need to follow these simple steps:
 * download and install a Web Server, i.e. [XAMPP](https://www.apachefriends.org/index.html)
 * [download the WeME folder](https://github.com/alod83/metadata_editor.git) from GitHub
 * use your database manager, i.e. [phpMyAdmin](https://www.phpmyadmin.net/), to create a new database named _metadata_editor_
-* check out the [config.php file](https://github.com/alod83/metadata_editor/blob/master/api/config.php) in our `metadata_editor/api` folder, to make sure all the data are correct on line 7: `function openDB($database="metadata_editor", $password=NULL, $username="root", $servername="localhost")`; change the fields you need to correctly connect to your database
-* in our `metadata_editor/dump` folder, find the [metadata_editor.sql file](https://github.com/alod83/metadata_editor/blob/master/dump/metadata_editor.sql), which contains the whole database structure, and import it in the _metadata_editor_ database, using your database manager
+* in our `metadata_editor/api` folder, check out the [config.php](https://github.com/alod83/metadata_editor/blob/master/api/config.php) file to make sure all the data are correct on line 7: `function openDB($database="metadata_editor", $password=NULL, $username="root", $servername="localhost")`; change the fields you need to correctly connect to your database
+* in our `metadata_editor/dump` folder, find the [metadata_editor.sql](https://github.com/alod83/metadata_editor/blob/master/dump/metadata_editor.sql) file, which contains the whole database structure, and import it in the _metadata_editor_ database, using your database manager
 
 ### Database Structure
 ![WeME Database Structure](https://image.ibb.co/nDZ4BQ/We_ME_db_structure.png)
