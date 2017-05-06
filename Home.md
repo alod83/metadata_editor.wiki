@@ -11,9 +11,9 @@ You can check out the online version of the Application [here](#..).
 To run WeME on your PC, you need to follow these simple steps:
 * download and install a Web Server, i.e. [XAMPP](https://www.apachefriends.org/index.html)
 * download our [Dump File](https://github.com/alod83/metadata_editor/blob/master/dump/metadata_editor.sql), which contains the database structure with all the tables
-* use your database manager, i.e. [phpMyAdmin](https://www.phpmyadmin.net/), to create a new database named "metadata_editor"
+* use your database manager, i.e. [phpMyAdmin](https://www.phpmyadmin.net/), to create a new database named _metadata_editor_
 * check out the [config.php file](https://github.com/alod83/metadata_editor/blob/master/api/config.php) to make sure all the data are correct on line 7: `function openDB($database="metadata_editor", $password=NULL, $username="root", $servername="localhost")`; change the fields you need to correctly connect to your database
-* import the dump file in the "metadata_editor" database, using your database manager
+* import the Dump File in the _metadata_editor_ database, using your database manager
 
 ### Database Structure
 ![WeME Database Structure](https://image.ibb.co/nDZ4BQ/We_ME_db_structure.png)
