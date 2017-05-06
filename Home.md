@@ -67,7 +67,7 @@ In this page, you can import a CSV file into the database. Since the import acti
 * the first line of your file must include the table fields, which you can copy from the input bar below the instructions;
 
 
-# Libraries
+## Libraries
 WeME uses the following libraries:
 * [jQuery](https://jquery.com/)
 * [FullPage.js](http://alvarotrigo.com/fullPage/)
