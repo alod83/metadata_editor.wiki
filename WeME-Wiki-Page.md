@@ -17,7 +17,7 @@ To run WeME on your PC, you need to follow these simple steps:
 ### Database Structure
 ![WeME Database Structure](https://image.ibb.co/nDZ4BQ/We_ME_db_structure.png)
 
-The database structure consists of five tables:
+The database structure consists of six tables:
 * **Persons**, **Places** and **CHO** tables: these tables contains all the data relative to the resources. Each table has some required fields (key_id, name, surname, birthdate, birthplace for Persons; key_id, original_name for Places; key_id, original_title, author, creation_date, type for CHO), which are required on client-side, during the insertion with the [Resource Editor](#resource-editor-page).
 * **Users**: this table contains all the data about registered users, such as email, password, first name and last name. These data are used during the login process and to associate a user to a collection.
 * **Collections**: this table contains the data to associate a user to his own collections.
