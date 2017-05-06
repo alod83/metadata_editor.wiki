@@ -8,12 +8,12 @@
 * [Introduction](#introduction)
 ** [Database Structure](#database-structure)
 * [Layout](#layout)
-** [Homepage](#homepage)
-** [Resource View Page](#resource-view-page)
-** [Resource Editor Page](#resource-editor-page)
-** [Collections Page](#collections-page)
-** [Database Page](#database-page)
-** [Import Page](#import-page)
++ [Homepage](#homepage)
++ [Resource View Page](#resource-view-page)
++ [Resource Editor Page](#resource-editor-page)
++ [Collections Page](#collections-page)
++ [Database Page](#database-page)
++ [Import Page](#import-page)
 * [Libraries](#libraries)
 
 
