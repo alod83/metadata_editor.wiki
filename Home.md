@@ -79,5 +79,6 @@ WeME uses the following libraries:
 * [JSZip](https://stuk.github.io/jszip/)
 * [FileSaver.js](https://github.com/eligrey/FileSaver.js/)
 
-
+## Credits
+This project was implemented by Francesco Sacchini (Website: [francescosacchini.com](http://francescosacchini.com) | Email: francesco.sacchini.y@gmail.com) as a thesis work, under the supervision of Andrea Marchetti and Angelica Lo Duca.
 
