@@ -7,6 +7,9 @@ Within the field of Digital Humanities, a great effort has been made to digitise
 You can check out the online version of the Application [here](#..).
 
 ## Installation
+
+> [**Video tutorial about the installation process**](https://youtu.be/xUjuByPiaKc)
+
 To run WeME on your PC, you need to follow these simple steps:
 * download and install a Web Server, i.e. [XAMPP](https://www.apachefriends.org/index.html)
 * [download the WeME folder](https://github.com/alod83/metadata_editor.git) from GitHub
