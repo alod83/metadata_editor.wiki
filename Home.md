@@ -54,6 +54,9 @@ The resource record consists of three sections:
 
 ### Collections Page
 ![WeME Collections Page](https://image.ibb.co/kc7Sy5/We_ME_collections.png)
+
+> [**Video tutorial about adding resources**](https://youtu.be/KOCfDD1IDUE)
+
 In this page, you can view, edit, export, add and delete your collections. The View button allows you to visualise your collection, dividing the resources by type. The Edit button allows you to edit your collection, adding or removing resources to/from it. The Export button allows you to export the collection in two different formats: [CSV (Comma-Separated Values)](https://en.wikipedia.org/wiki/Comma-separated_values), the most common format used to import data into the database, or [JSON-LD](https://en.wikipedia.org/wiki/JSON-LD), a method of encoding Linked Data using JSON.
 
 ***
